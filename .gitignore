@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & uploaded/generated artifacts
+backend/data/*.db
+backend/data/*.db-journal
+backend/weights/*.pt
+backend/weights/*.pth
+backend/weights/*.onnx
+
+# ML outputs (keep .gitkeep)
+ml/outputs/*.png
+ml/outputs/*.json
+!ml/outputs/.gitkeep
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
